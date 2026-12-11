@@ -40,7 +40,7 @@ FIELDS = [
     "slug", "title", "brand", "deadline", "dday_text", "category", "kind",
     "offer_type", "headcount", "tags", "img", "local_img", "url", "summary",
     "instagram", "apply_url", "winners", "target", "mission", "reward", "prep",
-    "result_at", "posted", "checked",
+    "result_at", "posted", "checked", "_cached_at",
 ]
 
 
@@ -223,8 +223,6 @@ def main():
 
     keep.sort(key=lambda x: (x.get("deadline") or "9999", x.get("title") or ""))
     items_out = [slim_item(x) for x in keep]
-    for x in items_out:
-        x.pop("_cached_at", None)
 
     payload = {
         "items": items_out,
