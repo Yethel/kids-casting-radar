@@ -45,7 +45,9 @@
   }
   * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
   html, body { margin: 0; padding: 0; }
+  html { background: var(--paper); }
   body {
+    max-width: 620px; margin: 0 auto;
     background: var(--paper);
     color: var(--ink);
     font-family: Pretendard, -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
@@ -108,7 +110,8 @@
   .empty { text-align: center; color: var(--ink-2); padding: 40px 20px; font-size: 13px; line-height: 1.5; }
 
   .sheet {
-    position: fixed; inset: 0; background: var(--paper); z-index: 20; overflow-y: auto;
+    position: fixed; inset: 0; margin: 0 auto; width: 100%; max-width: 620px;
+    background: var(--paper); z-index: 20; overflow-y: auto;
     transform: translateY(100%); transition: transform .24s cubic-bezier(.3,.8,.3,1);
     padding-bottom: calc(24px + env(safe-area-inset-bottom));
   }
