@@ -8,13 +8,19 @@
 
 ## 갱신
 
+정기 크롤링(9시·10시·18시)은 이 한 줄이면 끝납니다.
+
+```bash
+bash refresh.sh      # 미니앱 쪽 ig_data.py 가져오기 → build_data.py → 커밋 → push
+```
+
+직접 돌릴 때:
+
 ```bash
 python3 build_data.py        # 키즈캐스트 목록·상세 + ig_data.py 를 합쳐 data.json 생성, 새 이미지는 imgs/ 에 저장
 python3 build_data.py --no-img
-git add -A && git commit -m "data: 공고 갱신 $(date +%F' '%H:%M)" && git push
+git add -A && git commit -m "data: 공고 갱신" && git push
 ```
-
-정기 크롤링(9시·10시·18시)은 위 두 줄만 돌리면 됩니다.
 
 ## 파일
 
