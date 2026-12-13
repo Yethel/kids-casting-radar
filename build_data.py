@@ -79,6 +79,10 @@ def download_image(url):
     """이미지를 imgs/에 내려받고 상대 경로를 돌려준다. 실패하면 빈 문자열."""
     if not url:
         return ""
+    if url.startswith("https://yethel.github.io/kids-casting-radar/imgs/"):
+        rel = "imgs/" + url.rsplit("/", 1)[-1]
+        if os.path.exists(os.path.join(HERE, rel)):
+            return rel
     name = img_key(url)
     for ext in ("webp", "jpg", "png"):
         rel = "imgs/%s.%s" % (name, ext)
