@@ -189,6 +189,7 @@ const CHIP_DEFS = [
   {k:'today', label:'오늘 마감'},
   {k:'릴스', label:'릴스'},
   {k:'피드', label:'피드'},
+  {k:'서포터즈', label:'서포터즈'},
   {k:'winners', label:'당첨결과'}
 ];
 let items = [];
@@ -256,6 +257,7 @@ function match(item) {
     if (dd.left < 0) return false;
     if (filter === 'today' && dd.left !== 0) return false;
     if (filter === 'star' && !isStarred(item.slug)) return false;
+    if (filter === '서포터즈' && item.kind !== '서포터즈' && !(item.title || '').includes('서포터즈') && !(item.tags || []).includes('서포터즈')) return false;
     if (['릴스','피드','블로그','예비맘'].includes(filter) && !(item.tags || []).includes(filter)) return false;
   }
   if (query) {
@@ -269,7 +271,8 @@ function renderChips() {
   const alive = items.filter(i => i.kind !== '당첨결과' && dday(i).left >= 0);
   const winCount = items.filter(i => i.kind === '당첨결과').length;
   const counts = {all: alive.length, winners: winCount, today: alive.filter(i => dday(i).left === 0).length,
-    soon: alive.filter(i => dday(i).left <= 3).length, star: alive.filter(i => isStarred(i.slug)).length};
+    soon: alive.filter(i => dday(i).left <= 3).length, star: alive.filter(i => isStarred(i.slug)).length,
+    '서포터즈': alive.filter(i => i.kind === '서포터즈' || (i.title || '').includes('서포터즈') || (i.tags || []).includes('서포터즈')).length};
   $('#chips').innerHTML = CHIP_DEFS.map(c => {
     const n = counts[c.k];
     const badge = (n !== undefined) ? `<span class="n">${n}</span>` : '';
