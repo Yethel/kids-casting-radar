@@ -3572,6 +3572,372 @@ IG_ITEMS = [
         "posted": "2026-12-27",
         "checked": "2026-12-28 인스타 직접 수집",
     },
+    {
+        "slug": "ig-Dhg3nHXga_p",
+        "title": "나비잠 시그니처 팬티 기저귀 댓글 이벤트",
+        "brand": "나비잠",
+        "deadline": "2027-01-05",
+        "dday_text": "1/5 마감",
+        "category": "기저귀·위생",
+        "kind": "이벤트",
+        "offer_type": "이벤트",
+        "headcount": 50,
+        "tags": [
+            "이벤트",
+            "기저귀",
+            "팬티기저귀",
+            "나비잠"
+        ],
+        "img": "https://yethel.github.io/kids-casting-radar/imgs/ig-Dhg3nHXga_p.jpg",
+        "url": "https://www.instagram.com/p/Dhg3nHXga_p/",
+        "instagram": "https://www.instagram.com/p/Dhg3nHXga_p/",
+        "target": "한 해 동안 육아한 보호자 누구나",
+        "mission": "댓글로 나에게 칭찬 한마디 남기기",
+        "reward": "나비잠 시그니처 팬티 기저귀 본품 1팩 (50명)",
+        "prep": [
+            "@nabizam.official 팔로우",
+            "댓글에 육아하느라 고생한 나에게 칭찬 남기기",
+            "친구 소환/게시글 공유 시 확률 UP"
+        ],
+        "result_at": "2027-01-07 스토리 공지 및 개별 안내",
+        "posted": "2026-12-28",
+        "checked": "2026-12-29 인스타 직접 수집"
+    },
+    {
+        "slug": "ig-DhfPwrPD2DT",
+        "title": "엔젤앤비 신제품 얼리버드 체험단 (바디필로우·원형러그·낮잠이불)",
+        "brand": "엔젤앤비",
+        "deadline": "2027-01-04",
+        "dday_text": "1/4 마감",
+        "category": "침구·리빙",
+        "kind": "체험단",
+        "offer_type": "체험단",
+        "headcount": 30,
+        "tags": [
+            "체험단",
+            "낮잠이불",
+            "원형러그",
+            "바디필로우",
+            "엔젤앤비"
+        ],
+        "img": "https://yethel.github.io/kids-casting-radar/imgs/ig-DhfPwrPD2DT.jpg",
+        "url": "https://www.instagram.com/p/DhfPwrPD2DT/",
+        "instagram": "https://www.instagram.com/p/DhfPwrPD2DT/",
+        "target": "임산부(바디필로우), 12개월 이상 아이(슈크림 낮잠이불), 원형러그 희망 가정",
+        "mission": "수령 후 솔직한 후기 작성",
+        "reward": "선택 신제품 1종 + 미션 완료 시 휴대용 젖병세척키트 or 슈크림 내복 (베스트 2명/제품 슈크림 내복)",
+        "prep": [
+            "@angelandbee_official 팔로우",
+            "프로필 링크 체험단 신청서 작성",
+            "게시물에 '신청 완료' 댓글"
+        ],
+        "result_at": "개별 DM 안내",
+        "posted": "2026-12-28",
+        "checked": "2026-12-29 인스타 직접 수집"
+    },
+    {
+        "slug": "ig-DhfGWnID5fI",
+        "title": "리안 플릭 절충형 유모차 모카브라운 체험단",
+        "brand": "리안",
+        "deadline": "2027-01-05",
+        "dday_text": "1/5 마감",
+        "category": "유모차·카시트",
+        "kind": "체험단",
+        "offer_type": "체험단",
+        "headcount": 0,
+        "tags": [
+            "체험단",
+            "유모차",
+            "절충형유모차",
+            "리안"
+        ],
+        "img": "https://yethel.github.io/kids-casting-radar/imgs/ig-DhfGWnID5fI.jpg",
+        "url": "https://www.instagram.com/p/DhfGWnID5fI/",
+        "instagram": "https://www.instagram.com/p/DhfGWnID5fI/",
+        "target": "유모차 사용 영유아 가정",
+        "mission": "수령 후 4주간 일상 리뷰 콘텐츠 작성",
+        "reward": "리안 플릭 스페셜 에디션 모카브라운 절충형 유모차",
+        "prep": [
+            "@ryan_aone 팔로우 및 게시물 확인",
+            "스토리 공유 시 확률 UP"
+        ],
+        "result_at": "별도 안내",
+        "posted": "2026-12-28",
+        "checked": "2026-12-29 인스타 직접 수집"
+    },
+    {
+        "slug": "ig-DhZto2bgn6I",
+        "title": "미소자매 어린이집 네임택 신제품 체험단",
+        "brand": "미소자매",
+        "deadline": "2026-12-31",
+        "dday_text": "12/31 20시 마감",
+        "category": "어린이집·외출",
+        "kind": "체험단",
+        "offer_type": "체험단",
+        "headcount": 10,
+        "tags": [
+            "체험단",
+            "네임택",
+            "어린이집준비물",
+            "미소자매"
+        ],
+        "img": "https://yethel.github.io/kids-casting-radar/imgs/ig-DhZto2bgn6I.jpg",
+        "url": "https://www.instagram.com/p/DhZto2bgn6I/",
+        "instagram": "https://www.instagram.com/p/DhZto2bgn6I/",
+        "target": "어린이집 네임택 필요한 공개 계정 아기 가정",
+        "mission": "수령 후 1주일 내 인스타 피드 1건 + 사진 2장 이상 전달",
+        "reward": "미소자매 자수 어린이집 네임택 신제품 (10명)",
+        "prep": [
+            "@miso._.sisters 팔로우",
+            "댓글에 아기 개월 수 + 친구 태그"
+        ],
+        "result_at": "2026-12-31 자정 전",
+        "posted": "2026-12-25",
+        "checked": "2026-12-29 인스타 직접 수집"
+    },
+    {
+        "slug": "ig-DhfCdcXH2hC",
+        "title": "베베코지 오리고 붙이기 가위놀이 체험단",
+        "brand": "베베코지",
+        "deadline": "2026-12-31",
+        "dday_text": "12/31 마감",
+        "category": "장난감·교구",
+        "kind": "체험단",
+        "offer_type": "체험단",
+        "headcount": 7,
+        "tags": [
+            "체험단",
+            "교구",
+            "엄마표놀이",
+            "베베코지"
+        ],
+        "img": "https://yethel.github.io/kids-casting-radar/imgs/ig-DhfCdcXH2hC.jpg",
+        "url": "https://www.instagram.com/p/DhfCdcXH2hC/",
+        "instagram": "https://www.instagram.com/p/DhfCdcXH2hC/",
+        "target": "공개 계정 육아 가정",
+        "mission": "수령 후 경품 후기 작성",
+        "reward": "베베코지 오리고 붙이기 (7명)",
+        "prep": [
+            "@bebecozy_official 팔로우",
+            "스토어 상품찜",
+            "스토리 공유 + 좋아요 + '참여 완료' 댓글"
+        ],
+        "result_at": "개별 DM 연락",
+        "posted": "2026-12-28",
+        "checked": "2026-12-29 인스타 직접 수집"
+    },
+    {
+        "slug": "ig-DhU1SzGC3Ov",
+        "title": "누비 스텐 원터치 물병 릴스 체험단",
+        "brand": "누비코리아",
+        "deadline": "2026-12-29",
+        "dday_text": "오늘 마감",
+        "category": "수유·이유식",
+        "kind": "체험단",
+        "offer_type": "체험단",
+        "headcount": 10,
+        "tags": [
+            "체험단",
+            "릴스",
+            "유아물병",
+            "어린이집물병",
+            "누비"
+        ],
+        "img": "https://yethel.github.io/kids-casting-radar/imgs/ig-DhU1SzGC3Ov.jpg",
+        "url": "https://www.instagram.com/p/DhU1SzGC3Ov/",
+        "instagram": "https://www.instagram.com/p/DhU1SzGC3Ov/",
+        "target": "물병 사용하는 영유아 가정",
+        "mission": "아이 얼굴과 사용 모습 담긴 인스타 릴스 1건 (@nubykorea 태그)",
+        "reward": "누비 316 스텐 원터치 물병 (10명)",
+        "prep": [
+            "@nubykorea 프로필 링크에서 응모"
+        ],
+        "result_at": "2026-12-30 개별 이메일 안내",
+        "posted": "2026-12-24",
+        "checked": "2026-12-29 인스타 직접 수집"
+    },
+    {
+        "slug": "ig-DhU1cAeMKqC",
+        "title": "마이비 얼룩제거제 플러스 릴스 체험단",
+        "brand": "마이비",
+        "deadline": "2026-12-29",
+        "dday_text": "오늘 마감",
+        "category": "생활·세제",
+        "kind": "체험단",
+        "offer_type": "체험단",
+        "headcount": 30,
+        "tags": [
+            "체험단",
+            "릴스",
+            "얼룩제거제",
+            "육아세제",
+            "마이비"
+        ],
+        "img": "https://yethel.github.io/kids-casting-radar/imgs/ig-DhU1cAeMKqC.jpg",
+        "url": "https://www.instagram.com/p/DhU1cAeMKqC/",
+        "instagram": "https://www.instagram.com/p/DhU1cAeMKqC/",
+        "target": "공개 계정 육아 가정",
+        "mission": "실제 얼룩 사용 전·후 변화 담은 인스타 릴스 1건",
+        "reward": "마이비 얼룩제거제 플러스 (30명)",
+        "prep": [
+            "@mybee_official 팔로우·좋아요·스토리 공유",
+            "프로필 링크 신청서 작성"
+        ],
+        "result_at": "2026-12-30 개별 이메일 안내",
+        "posted": "2026-12-24",
+        "checked": "2026-12-29 인스타 직접 수집"
+    },
+    {
+        "slug": "ig-DhepQaeEpdW",
+        "title": "휠라키즈 리틀에샤페 뉴컬러 체험단 (130~210mm)",
+        "brand": "휠라키즈",
+        "deadline": "2027-01-06",
+        "dday_text": "1/6 마감",
+        "category": "패션·잡화",
+        "kind": "체험단",
+        "offer_type": "체험단",
+        "headcount": 10,
+        "tags": [
+            "체험단",
+            "유아신발",
+            "키즈운동화",
+            "휠라키즈"
+        ],
+        "img": "https://yethel.github.io/kids-casting-radar/imgs/ig-DhepQaeEpdW.jpg",
+        "url": "https://www.instagram.com/p/DhepQaeEpdW/",
+        "instagram": "https://www.instagram.com/p/DhepQaeEpdW/",
+        "target": "130~210mm 사이즈 아이 가정",
+        "mission": "수령 후 체험 후기 작성",
+        "reward": "리틀에샤페 베이킹 뉴컬러(얼그레이/레몬크림 택1) (10명)",
+        "prep": [
+            "@filakids 팔로우·좋아요·스토리 공유",
+            "댓글에 컬러+사이즈 남기기"
+        ],
+        "result_at": "2027-01-08 휠라키즈 인스타 스토리",
+        "posted": "2026-12-27",
+        "checked": "2026-12-29 인스타 직접 수집"
+    },
+    {
+        "slug": "ig-Dhg3aARk3p_",
+        "title": "마키즈 코리아 서포터즈 메이트 1기 (90~120 사이즈)",
+        "brand": "마키즈 코리아",
+        "deadline": "2027-01-06",
+        "dday_text": "1/6 마감",
+        "category": "패션·잡화",
+        "kind": "서포터즈",
+        "offer_type": "서포터즈",
+        "headcount": 20,
+        "tags": [
+            "서포터즈",
+            "유아동복",
+            "키즈패션",
+            "마키즈"
+        ],
+        "img": "https://yethel.github.io/kids-casting-radar/imgs/ig-Dhg3aARk3p_.jpg",
+        "url": "https://www.instagram.com/p/Dhg3aARk3p_/",
+        "instagram": "https://www.instagram.com/p/Dhg3aARk3p_/",
+        "target": "90~120 사이즈 착용 가능한 아이",
+        "mission": "3개월간 스타일링 콘텐츠 인스타 피드/릴스 업로드",
+        "reward": "마키즈 제품 제공 (소문내기 이벤트 맨투맨 5명 별도)",
+        "prep": [
+            "@markeys_kr 팔로우·좋아요",
+            "프로필 링크 지원서 제출",
+            "댓글에 [메이트 1기 도전]"
+        ],
+        "result_at": "2027-01-08 개별 DM 연락",
+        "posted": "2026-12-28",
+        "checked": "2026-12-29 인스타 직접 수집"
+    },
+    {
+        "slug": "ig-DhhP8Z_itwG",
+        "title": "꾸꾸에떼 27년 봄시즌 서포터즈 (75~110cm)",
+        "brand": "꾸꾸에떼",
+        "deadline": "2027-01-06",
+        "dday_text": "1/6 마감",
+        "category": "패션·잡화",
+        "kind": "서포터즈",
+        "offer_type": "서포터즈",
+        "headcount": 8,
+        "tags": [
+            "서포터즈",
+            "아기옷",
+            "봄시즌",
+            "꾸꾸에떼"
+        ],
+        "img": "https://yethel.github.io/kids-casting-radar/imgs/ig-DhhP8Z_itwG.jpg",
+        "url": "https://www.instagram.com/p/DhhP8Z_itwG/",
+        "instagram": "https://www.instagram.com/p/DhhP8Z_itwG/",
+        "target": "키 75~110cm 여아/남아 (공개 계정)",
+        "mission": "2027년 2~4월 시즌 제품 착용 콘텐츠 업로드",
+        "reward": "꾸꾸에떼 27 봄시즌 서포터즈 혜택 (8명)",
+        "prep": [
+            "@coucou.ete 팔로우·좋아요·스토리 공유",
+            "댓글에 키/몸무게/성별 기재"
+        ],
+        "result_at": "게시물 태그 안내",
+        "posted": "2026-12-28",
+        "checked": "2026-12-29 인스타 직접 수집"
+    },
+    {
+        "slug": "ig-DhfMtcQGAW5",
+        "title": "유라비 2027 URAVI FRIENDS 1기 서포터즈",
+        "brand": "유라비",
+        "deadline": "2027-01-25",
+        "dday_text": "1/11~1/25 모집",
+        "category": "패션·잡화",
+        "kind": "서포터즈",
+        "offer_type": "서포터즈",
+        "headcount": 10,
+        "tags": [
+            "서포터즈",
+            "아동복",
+            "데일리룩",
+            "유라비"
+        ],
+        "img": "https://yethel.github.io/kids-casting-radar/imgs/ig-DhfMtcQGAW5.jpg",
+        "url": "https://www.instagram.com/p/DhfMtcQGAW5/",
+        "instagram": "https://www.instagram.com/p/DhfMtcQGAW5/",
+        "target": "KIDS 5명 / JUNIOR 5명",
+        "mission": "유라비 인기 상품 착용 체험 및 후기",
+        "reward": "유라비 인기 상품 무료 체험 (총 10명)",
+        "prep": [
+            "@uravi2016 모집 이미지 참고 후 1/11~1/25 신청"
+        ],
+        "result_at": "추후 안내",
+        "posted": "2026-12-28",
+        "checked": "2026-12-29 인스타 직접 수집"
+    },
+    {
+        "slug": "ig-Dhf3glBk-Cb",
+        "title": "용인 비위치 셀프바베큐장 서포터즈 4기",
+        "brand": "비위치 셀프바베큐",
+        "deadline": "2027-01-31",
+        "dday_text": "1/1~1/31 모집",
+        "category": "체험·나들이",
+        "kind": "서포터즈",
+        "offer_type": "서포터즈",
+        "headcount": 0,
+        "tags": [
+            "서포터즈",
+            "용인",
+            "가족나들이",
+            "바베큐",
+            "얼음썰매"
+        ],
+        "img": "https://yethel.github.io/kids-casting-radar/imgs/ig-Dhf3glBk-Cb.jpg",
+        "url": "https://www.instagram.com/p/Dhf3glBk-Cb/",
+        "instagram": "https://www.instagram.com/p/Dhf3glBk-Cb/",
+        "target": "겨울 가족 나들이 가능한 육아 가정 (용인)",
+        "mission": "인스타 릴스 후기 1건 (공동작업자 등록 필수)",
+        "reward": "개별 바베큐장 무료 이용 + 매점 5만원권 (평일·주말·공휴일)",
+        "prep": [
+            "@bewitch__official 팔로우",
+            "댓글에 '서포터즈 참여' 남기기"
+        ],
+        "result_at": "개별 DM 안내",
+        "posted": "2026-12-28",
+        "checked": "2026-12-29 인스타 직접 수집"
+    },
 ]
 
 WINNERS = [
