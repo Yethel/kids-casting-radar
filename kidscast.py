@@ -23,7 +23,7 @@ def card_list(page_html):
         title = re.search(r"<h3>(.*?)</h3>", block, re.S)
         brand = re.search(r'class="casting-card-brand">(.*?)</p>', block, re.S)
         dl = re.search(r'class="casting-card-deadline" dateTime="([^"]+)"[^>]*>(.*?)</time>', block, re.S)
-        img = re.search(r'src="(/_next/image\?url=[^"]+)"', block)
+        img = re.search(r'src="(/_next/image\?url=[^"]+|/images/castings/[^"]+)"', block)
         out.append(
             {
                 "slug": slug,

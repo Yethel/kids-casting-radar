@@ -47,7 +47,7 @@ FIELDS = [
 def fetch(url, timeout=10):
     r = requests.get(url, headers=UA, timeout=timeout)
     r.raise_for_status()
-    return r.text
+    return r.content.decode("utf-8", "replace")
 
 
 def today():
@@ -70,7 +70,7 @@ def load_prev():
 
 def img_key(url):
     """키즈캐스트 이미지 주소 → 로컬 파일 이름(주소의 dpl 파라미터가 바뀌어도 같은 키)."""
-    m = re.search(r"images%2Fcastings%2F([0-9A-Za-z._-]+?\.webp)", url or "")
+    m = re.search(r"images(?:/|%2F)castings(?:/|%2F)([0-9A-Za-z._-]+?\.webp)", url or "")
     key = m.group(1) if m else (url or "")
     return hashlib.sha1(key.encode()).hexdigest()[:24]
 
