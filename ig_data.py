@@ -3997,6 +3997,304 @@ IG_ITEMS = [
     {"slug": "ig-DhjEQY8SefX", "title": "모모리 아동복마켓 미니로브 모자 이벤트", "brand": "현우맘/모모리 (@hyunoo1117)", "kind": "이벤트", "source": "인스타", "deadline": "2027-01-02", "quota": "1명", "target": "아기·키즈 가정", "benefit": "미니로브 모자 (색상 랜덤)", "summary": "모모리 사이트 회원가입+하트+댓글 '참여완료**번호'. 1/3(월) 발표.", "tags": ["아동복", "아기모자", "이벤트"], "instagram": "https://www.instagram.com/p/DhjEQY8SefX/", "img": "https://yethel.github.io/kids-casting-radar/imgs/ig-DhjEQY8SefX.jpg"},
     {"slug": "ig-DhhhujiH2lK", "title": "이안로그 쇼핑몰 오픈 기념 아기 한복 이벤트", "brand": "이안로그 (@ian.log_daily)", "kind": "이벤트", "source": "인스타", "deadline": "2027-01-06", "quota": "1명", "target": "0~5세 (XS/S/M)", "benefit": "주문제작 아기 한복 (XS 0~2세 / S 3~4세 / M 4~5세)", "summary": "12/29~1/6 자정, 1/7 낮 12시 발표. 팔로우+좋아요+프로필 쇼핑몰 클릭+원하는 사이즈·축하 댓글.", "tags": ["아기한복", "설한복", "이벤트"], "instagram": "https://www.instagram.com/p/DhhhujiH2lK/", "img": "https://yethel.github.io/kids-casting-radar/imgs/ig-DhhhujiH2lK.jpg"},
     {"slug": "ig-DhmRiQ1SOuq", "title": "OOZU 주니어의류 130호 아동복 럭키박스", "brand": "OOZU (@oozu_official)", "kind": "럭키박스", "source": "인스타", "deadline": "2027-01-01", "quota": "20세트 한정 / 1/1 10시 오픈", "target": "130호 ONLY", "benefit": "겨울 상품 3종 랜덤 (후드·맨투맨·팬츠 등) 29,900원", "summary": "1/1(금) 오전 10시 오픈, 20세트 한정. 지난 시즌 겨울 아이템 3종 랜덤 구성 29,900원(교환/변경 불가).", "tags": ["럭키박스", "아동복", "주니어"], "instagram": "https://www.instagram.com/p/DhmRiQ1SOuq/", "img": "https://yethel.github.io/kids-casting-radar/imgs/ig-DhmRiQ1SOuq.jpg"},
+    {
+        "slug": "ig-Dhnf8FXQ5bl",
+        "title": "스엔코 1월 웰컴패키지 체험단 (임신·출산 육아템·장난감)",
+        "brand": "스엔코",
+        "deadline": "2027-01-10",
+        "dday_text": "",
+        "category": "유아용품",
+        "kind": "체험단",
+        "offer_type": "제품제공",
+        "headcount": 30,
+        "tags": [
+            "피드",
+            "공개계정",
+            "예비맘",
+            "출산준비"
+        ],
+        "img": "https://yethel.github.io/kids-casting-radar/imgs/ig-Dhnf8FXQ5bl.jpg",
+        "url": "https://www.instagram.com/p/Dhnf8FXQ5bl/",
+        "instagram": "https://www.instagram.com/p/Dhnf8FXQ5bl/",
+        "summary": "예비맘·예비아빠 및 출산 후 3개월 이내 초보맘·초보아빠 대상 육아템·장난감 웰컴패키지 체험단 30명 (후기 2회)",
+        "target": "공개 계정 예비맘·예비아빠 또는 출산 후 3개월 이내 보호자 (30명)",
+        "mission": "체험 후기 2회 업로드",
+        "reward": "스엔코 1월 웰컴패키지 (육아템·장난감)",
+        "prep": [
+            "@skybabykorea 팔로우",
+            "프로필 링크 [1월] 스엔코 웰컴패키지 구글 폼 작성",
+            "댓글에 친구 소환"
+        ],
+        "result_at": "2027-01-11(월)",
+        "posted": "2026-12-31",
+        "checked": "2027-01-01 인스타 직접 수집"
+    },
+    {
+        "slug": "ig-Dhm49ntgahR",
+        "title": "에르베 아기 목욕의자 + 놀이 플레이트 세트 체험단",
+        "brand": "에르베",
+        "deadline": "2027-01-15",
+        "dday_text": "출시일까지",
+        "category": "목욕/위생",
+        "kind": "체험단",
+        "offer_type": "제품제공",
+        "headcount": 5,
+        "tags": [
+            "아기목욕의자",
+            "목욕용품",
+            "피드"
+        ],
+        "img": "https://yethel.github.io/kids-casting-radar/imgs/ig-Dhm49ntgahR.jpg",
+        "url": "https://www.instagram.com/p/Dhm49ntgahR/",
+        "instagram": "https://www.instagram.com/p/Dhm49ntgahR/",
+        "summary": "에르베 아기 목욕의자 + 놀이 플레이트 세트 신제품 출시 기념 체험단 5명 (모집: 12/31~출시일까지)",
+        "target": "아기 보호자 (5명)",
+        "mission": "사용 후기 업로드",
+        "reward": "에르베 아기 목욕의자 + 놀이 플레이트 세트",
+        "prep": [
+            "@herbe_baby 팔로우 + 좋아요·저장",
+            "댓글에 아기 개월 수 남기기"
+        ],
+        "result_at": "선정자 개별 DM",
+        "posted": "2026-12-31",
+        "checked": "2027-01-01 인스타 직접 수집"
+    },
+    {
+        "slug": "ig-Dhktx2yn5P_",
+        "title": "또니맘 ㅍㅁㄷ 신상 낮잠이불 체험단 이벤트",
+        "brand": "또니맘 공구",
+        "deadline": "2027-01-03",
+        "dday_text": "",
+        "category": "유아침구",
+        "kind": "이벤트",
+        "offer_type": "제품제공",
+        "headcount": 5,
+        "tags": [
+            "낮잠이불",
+            "어린이집준비물",
+            "댓글이벤트"
+        ],
+        "img": "https://yethel.github.io/kids-casting-radar/imgs/ig-Dhktx2yn5P_.jpg",
+        "url": "https://www.instagram.com/p/Dhktx2yn5P_/",
+        "instagram": "https://www.instagram.com/p/Dhktx2yn5P_/",
+        "summary": "신학기 런칭 공구 앞둔 ㅍㅁㄷ 신상 낮잠이불 초성 퀴즈 체험단 이벤트 5명",
+        "target": "아기·유아 보호자 (5명)",
+        "mission": "체험 후기",
+        "reward": "신상 낮잠이불 세트 (랜덤 추첨, 5명)",
+        "prep": [
+            "댓글에 ㅍㅁㄷ 정답 + 써보고 싶은 이유 남기기"
+        ],
+        "result_at": "2027-01-04(월) 오전 중",
+        "posted": "2026-12-30",
+        "checked": "2027-01-01 인스타 직접 수집"
+    },
+    {
+        "slug": "ig-Dhj9Up_oA0O",
+        "title": "데일리라이크 웜블룸 극세사 겨울 차렵이불 이벤트",
+        "brand": "데일리라이크 키즈",
+        "deadline": "2027-01-06",
+        "dday_text": "",
+        "category": "유아침구",
+        "kind": "이벤트",
+        "offer_type": "제품제공",
+        "headcount": 0,
+        "tags": [
+            "키즈침구",
+            "차렵이불",
+            "댓글이벤트"
+        ],
+        "img": "https://yethel.github.io/kids-casting-radar/imgs/ig-Dhj9Up_oA0O.jpg",
+        "url": "https://www.instagram.com/p/Dhj9Up_oA0O/",
+        "instagram": "https://www.instagram.com/p/Dhj9Up_oA0O/",
+        "summary": "데일리라이크 키즈 60수 순면·극세사 웜블룸 겨울 차렵이불 댓글 이벤트 (당첨 시 포토 리뷰 필수)",
+        "target": "인스타그램 사용자",
+        "mission": "당첨 시 포토 리뷰 필수 (2차 마케팅 활용)",
+        "reward": "웜블룸 극세사 겨울 차렵이불",
+        "prep": [
+            "@dailylike_official 팔로우 + 좋아요",
+            "기대평 댓글 + 친구 태그 (스토리 공유 확률 UP)"
+        ],
+        "result_at": "개별 안내",
+        "posted": "2026-12-29",
+        "checked": "2027-01-01 인스타 직접 수집"
+    },
+    {
+        "slug": "ig-DhfKIjFmTuS",
+        "title": "2027 유라비(URAVI) 프렌즈 1기 아동복 서포터즈 모집",
+        "brand": "유라비",
+        "deadline": "2027-01-25",
+        "dday_text": "1/11~1/25",
+        "category": "의류/패션",
+        "kind": "서포터즈",
+        "offer_type": "제품제공",
+        "headcount": 10,
+        "tags": [
+            "아동복",
+            "서포터즈",
+            "키즈모델"
+        ],
+        "img": "https://yethel.github.io/kids-casting-radar/imgs/ig-DhfKIjFmTuS.jpg",
+        "url": "https://www.instagram.com/p/DhfKIjFmTuS/",
+        "instagram": "https://www.instagram.com/p/DhfKIjFmTuS/",
+        "summary": "유라비 키즈·주니어 데일리룩 1기 서포터즈 (KIDS 5명 / JUNIOR 5명, 1/11~1/25 모집)",
+        "target": "KIDS 5명 / JUNIOR 5명 (총 10명)",
+        "mission": "모집 이미지 참고",
+        "reward": "유라비 인기 상품 무료 체험",
+        "prep": [
+            "모집 이미지 상세 내용 확인 후 지원"
+        ],
+        "result_at": "개별 안내",
+        "posted": "2026-12-28",
+        "checked": "2027-01-01 인스타 직접 수집"
+    },
+    {
+        "slug": "ig-Dhmv8pPgp_Z",
+        "title": "몽디에스 2027 새해 인사 댓글 이벤트",
+        "brand": "몽디에스",
+        "deadline": "2027-01-06",
+        "dday_text": "",
+        "category": "스킨케어",
+        "kind": "이벤트",
+        "offer_type": "제품제공",
+        "headcount": 20,
+        "tags": [
+            "유아스킨케어",
+            "댓글이벤트"
+        ],
+        "img": "https://yethel.github.io/kids-casting-radar/imgs/ig-Dhmv8pPgp_Z.jpg",
+        "url": "https://www.instagram.com/p/Dhmv8pPgp_Z/",
+        "instagram": "https://www.instagram.com/p/Dhmv8pPgp_Z/",
+        "summary": "2027년 새해 맞이 몽디에스 새해 인사 댓글 이벤트 (20명 추첨 선물 증정)",
+        "target": "인스타그램 사용자 (20명)",
+        "mission": "별도 후기 없음",
+        "reward": "몽디에스 선물 (20명)",
+        "prep": [
+            "@mongdies_official 팔로우 + 좋아요",
+            "댓글에 참여 완료 + 새해 인사 남기기 (친구 태그·스토리 공유 확률 UP)"
+        ],
+        "result_at": "2027-01-11(월) 스토리·개별 DM",
+        "posted": "2026-12-31",
+        "checked": "2027-01-01 인스타 직접 수집"
+    },
+    {
+        "slug": "ig-Dhj9WNQimMB",
+        "title": "위틀집×보타니컬테라피 인스타 오픈 팔로우 이벤트",
+        "brand": "보타니컬테라피",
+        "deadline": "2027-01-10",
+        "dday_text": "",
+        "category": "스킨케어",
+        "kind": "이벤트",
+        "offer_type": "경품",
+        "headcount": 0,
+        "tags": [
+            "신생아로션",
+            "팔로우이벤트",
+            "상품권"
+        ],
+        "img": "https://yethel.github.io/kids-casting-radar/imgs/ig-Dhj9WNQimMB.jpg",
+        "url": "https://www.instagram.com/p/Dhj9WNQimMB/",
+        "instagram": "https://www.instagram.com/p/Dhj9WNQimMB/",
+        "summary": "신생아 로션 브랜드 보타니컬테라피 인스타 오픈 기념 팔로우 이벤트 (신세계 상품권 3만원 추첨)",
+        "target": "인스타그램 사용자",
+        "mission": "별도 후기 없음",
+        "reward": "신세계 상품권 3만원권",
+        "prep": [
+            "@botanicaltherapy.official 팔로우 + 팔로우 완료 댓글 (@whittle_zip 팔로우 시 확률 UP)"
+        ],
+        "result_at": "2027-01-11(월) 당첨 피드",
+        "posted": "2026-12-29",
+        "checked": "2027-01-01 인스타 직접 수집"
+    },
+    {
+        "slug": "ig-DhNZmIaiHmm",
+        "title": "제니비니×아도르 겨울 신상·생활한복 랜덤 증정 이벤트",
+        "brand": "제니비니",
+        "deadline": "2027-01-31",
+        "dday_text": "주1회 발표",
+        "category": "의류/패션",
+        "kind": "이벤트",
+        "offer_type": "제품제공",
+        "headcount": 0,
+        "tags": [
+            "아기한복",
+            "유아복",
+            "댓글이벤트"
+        ],
+        "img": "https://yethel.github.io/kids-casting-radar/imgs/ig-DhNZmIaiHmm.jpg",
+        "url": "https://www.instagram.com/p/DhNZmIaiHmm/",
+        "instagram": "https://www.instagram.com/p/DhNZmIaiHmm/",
+        "summary": "베베~100cm 설날 누비배자·색동한복·후리스 생활한복 겨울 신상 랜덤 증정 (댓글 사이즈 작성, 주 1회 발표)",
+        "target": "베베~100cm 아이 보호자",
+        "mission": "별도 후기 없음",
+        "reward": "아도르 겨울 신상·한복 랜덤 증정",
+        "prep": [
+            "피드 저장 필수",
+            "댓글에 아이 사이즈 남기기"
+        ],
+        "result_at": "매주 1회 랜덤 발표 (본인 댓글 대댓)",
+        "posted": "2026-12-21",
+        "checked": "2027-01-01 인스타 직접 수집"
+    },
+    {
+        "slug": "ig-DhjbEBrDOpO",
+        "title": "베베쿡 라브리에 인리치드 크림 소문내기 이벤트",
+        "brand": "라브리에(베베쿡)",
+        "deadline": "2027-01-07",
+        "dday_text": "",
+        "category": "스킨케어",
+        "kind": "이벤트",
+        "offer_type": "제품제공",
+        "headcount": 3,
+        "tags": [
+            "아기크림",
+            "스토리공유",
+            "베베쿡"
+        ],
+        "img": "https://yethel.github.io/kids-casting-radar/imgs/ig-DhjbEBrDOpO.jpg",
+        "url": "https://www.instagram.com/p/DhjbEBrDOpO/",
+        "instagram": "https://www.instagram.com/p/DhjbEBrDOpO/",
+        "summary": "베베쿡 신규 스킨케어 브랜드 라브리에(세콜지 3:1:1) 인리치드 크림 소문내기 이벤트 3명 (공구 1/4~1/7)",
+        "target": "아기·유아 보호자 (3명)",
+        "mission": "별도 후기 없음",
+        "reward": "라브리에 인리치드 크림 (3명)",
+        "prep": [
+            "게시글 스토리 공유",
+            "댓글에 참여완료 남기기 (친구 태그 시 확률 UP)"
+        ],
+        "result_at": "개별 안내",
+        "posted": "2026-12-29",
+        "checked": "2027-01-01 인스타 직접 수집"
+    },
+    {
+        "slug": "ig-DhnLa8FkmPB",
+        "title": "코코하니 신상 하트 실내복 댓글 이벤트 (무무즈 1/4 단독)",
+        "brand": "코코하니",
+        "deadline": "2027-01-03",
+        "dday_text": "1/4 오픈",
+        "category": "의류/패션",
+        "kind": "이벤트",
+        "offer_type": "제품제공",
+        "headcount": 5,
+        "tags": [
+            "아기실내복",
+            "코코하니",
+            "댓글이벤트"
+        ],
+        "img": "https://yethel.github.io/kids-casting-radar/imgs/ig-DhnLa8FkmPB.jpg",
+        "url": "https://www.instagram.com/p/DhnLa8FkmPB/",
+        "instagram": "https://www.instagram.com/p/DhnLa8FkmPB/",
+        "summary": "1/4(월) 오전 10시 무무즈 단독 신상 하트 실내복(9,810원·전제품 10% 할인) 출시 기념 댓글 이벤트 5명",
+        "target": "인스타그램 사용자 (5명)",
+        "mission": "별도 후기 없음",
+        "reward": "코코하니 신상 빌리골지 하트 실내복 (5명)",
+        "prep": [
+            "@cchn.shop 팔로우 + 좋아요",
+            "댓글에 하트 남기기"
+        ],
+        "result_at": "2027-01-03(일) 피드 발표",
+        "posted": "2026-12-31",
+        "checked": "2027-01-01 인스타 직접 수집"
+    },
 ]
 
 WINNERS = [
